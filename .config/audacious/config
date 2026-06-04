@@ -1,0 +1,26 @@
+
+[audgui]
+close_dialog_add=TRUE
+filebrowser_win=0,0,1920,1080
+filesel_path=/home/juan/Music/Favourite Songs
+
+[gtkui]
+column_widths=10,275,175,10,175,175,10,100,41,10,275,275,275,10,275,175,75,10
+player_maximized=TRUE
+show_remaining_time=TRUE
+
+[gtkui-layout]
+item0_name=Spectrum Analyzer
+item0_pos=-1,0,0,950,509
+item1_name=OpenGL Spectrum Analyzer
+item1_pos=-1,0,0,472,509
+item2_name=VU Meter
+item2_pos=-1,0,0,950,509
+item3_name=Blur Scope
+item3_pos=-1,0,0,950,509
+item4_name=Album Art
+item4_pos=-1,0,0,950,1026
+item_count=5
+
+[skins]
+skin=/usr/share/audacious/Skins/Default

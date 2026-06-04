@@ -1,0 +1,10 @@
+*.swp
+*~
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+node_modules/
+.initial_startup_done
+.cache/
+cache/
